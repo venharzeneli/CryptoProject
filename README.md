@@ -2,7 +2,7 @@
 
 A modern cryptocurrency tracking app built with React, focused on clean UI, dynamic data fetching, and scalable component structure.
 
-🔗 Live Demo : https://crypto-project-ujy4-2ylv50bf9-venharzenelis-projects.vercel.app/
+🔗 Live Demo : https://crypto-project-uf9l.vercel.app/
 
 ✨ Features
 Real-time crypto data from CoinGecko API
