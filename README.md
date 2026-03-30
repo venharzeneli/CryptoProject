@@ -10,11 +10,17 @@ Search and filter coins by name or symbol
 Sorting by price and 24h performance
 Dynamic routing for detailed coin pages
 Responsive dark-themed UI
+
+
 🛠️ Tech Stack
 React (Hooks: useState, useEffect)
 React Router (dynamic routes with useParams)
 Vite
 REST API integration
+
+
+
+
 📌 Highlights
 Clean component-based architecture
 Efficient state management and data handling
