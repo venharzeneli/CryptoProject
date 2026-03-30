@@ -1,16 +1,27 @@
-# React + Vite
+ 🚀 Crypto Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern cryptocurrency tracking app built with React, focused on clean UI, dynamic data fetching, and scalable component structure.
 
-Currently, two official plugins are available:
+🔗 Live Demo : https://crypto-project-ujy4-2ylv50bf9-venharzenelis-projects.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+✨ Features
+Real-time crypto data from CoinGecko API
+Search and filter coins by name or symbol
+Sorting by price and 24h performance
+Dynamic routing for detailed coin pages
+Responsive dark-themed UI
 
-## React Compiler
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+🛠️ Tech Stack
+React (Hooks: useState, useEffect)
+React Router (dynamic routes with useParams)
+Vite
+REST API integration
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+
+📌 Highlights
+Clean component-based architecture
+Efficient state management and data handling
+Practical use of API-driven UI rendering
