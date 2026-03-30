@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react'
 import { Routes, Route } from 'react-router'
-import HomePage from './pages/Home'
+import HomePage from './pages/home'
 import NotFoundPage from './pages/not-found'
 import AboutPage from './pages/about'
 import Header from './components/Header'
