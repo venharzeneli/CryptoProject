@@ -494,6 +494,52 @@ a {
   justify-content: center;
   align-items: center;
 }
+.chart-wrapper {
+  margin-top: 2rem;
+  background: #161b22;
+  padding: 1.5rem;
+  border-radius: 16px;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+.chart-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+}
+
+.chart-top h3 {
+  font-size: 1.2rem;
+  color: #fff;
+}
+
+.chart-buttons {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.chart-buttons button {
+  background: #0e1117;
+  color: #fff;
+  border: 1px solid rgba(255,255,255,0.12);
+  padding: 0.5rem 0.9rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.chart-buttons button:hover {
+  transform: translateY(-1px);
+}
+
+.chart-buttons button.active {
+  background: #fff;
+  color: #000;
+}
 @keyframes fadeIn {
   from {
     opacity: 0;
