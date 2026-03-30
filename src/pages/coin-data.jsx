@@ -3,7 +3,7 @@ import { useParams, Link } from 'react-router-dom'
 import Spinner from '../components/Spinner'
 const API_URL = import.meta.env.VITE_API_URL_COIN
 import { FaArrowLeft } from "react-icons/fa";
-
+import PriceChart from '../components/PriceChart';
 const CoinDataPage = () => {
     const { id } = useParams()
 
@@ -175,6 +175,8 @@ const CoinDataPage = () => {
                                 </div>
                             </div>
                         ) }
+                        <PriceChart coinId={ coin.id } />
+
                     </div>
                 ) }
             </div>
